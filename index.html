@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARYA ❤️ KEYSA</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:black;
+    color:white;
+}
+
+/* BACKGROUND */
+
+.background{
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#ff4d6d 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#ff85a2 0%,transparent 30%),
+    linear-gradient(135deg,#120018,#29002f,#43002f,#ff4d6d);
+
+    animation:bgMove 12s infinite alternate;
+
+    z-index:-5;
+}
+
+@keyframes bgMove{
+
+    0%{
+        transform:scale(1);
+    }
+
+    100%{
+        transform:scale(1.05);
+    }
+}
+
+/* REGISTER */
+
+.register-page{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #120018,
+    #2d0038,
+    #ff4d6d
+    );
+
+    z-index:999999;
+}
+
+.register-box{
+
+    width:90%;
+    max-width:340px;
+
+    padding:30px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(12px);
+
+    text-align:center;
+}
+
+.register-box h1{
+
+    margin-bottom:10px;
+}
+
+.register-box p{
+
+    margin-bottom:20px;
+}
+
+.register-box input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:14px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:
+    rgba(255,255,255,.15);
+
+    color:white;
+}
+
+.register-box button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff4d6d,
+    #ff85a2
+    );
+
+    color:white;
+
+    font-weight:bold;
+}
+
+.error{
+
+    margin-top:10px;
+
+    color:#ffd1d1;
+}
+
+/* CONTAINER */
+
+.container{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    text-align:center;
+}
+
+/* TITLE */
+
+.title{
+
+    font-size:40px;
+
+    font-weight:bold;
+
+    text-shadow:
+    0 0 15px white;
+}
+
+/* SLIDER */
+
+.slider{
+
+    position:relative;
+
+    width:260px;
+    height:340px;
+
+    margin-top:20px;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,.3);
+}
+
+.slide{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    opacity:0;
+
+    transition:1.5s;
+}
+
+.slide.active{
+
+    opacity:1;
+}
+
+.slide img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* TEXT */
+
+.text-box{
+
+    width:100%;
+    max-width:340px;
+
+    margin-top:20px;
+
+    padding:20px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(10px);
+
+    font-size:15px;
+
+    line-height:1.8;
+}
+
+/* LOVE */
+
+.big-love{
+
+    margin-top:20px;
+
+    font-size:85px;
+
+    animation:beat 1s infinite;
+
+    cursor:pointer;
+}
+
+@keyframes beat{
+
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+/* LOVE JATUH */
+
+.love{
+    position:absolute;
+    top:-20px;
+    color:white;
+    pointer-events:none;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+    to{
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+
+        opacity:0;
+    }
+}
+
+/* PAGE 2 */
+
+.page2{
+
+    position:fixed;
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #14001f,
+    #2d0038,
+    #ff4d6d
+    );
+
+    z-index:99999;
+
+    overflow:hidden;
+}
+
+/* LOGIN PRIVATE */
+
+.login-box{
+
+    width:90%;
+    max-width:320px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(10px);
+
+    text-align:center;
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+}
+
+.login-box button{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff4d6d,
+    #ff85a2
+    );
+
+    color:white;
+
+    font-weight:bold;
+}
+
+/* MEMORY */
+
+.memory-content{
+
+    display:none;
+
+    width:92%;
+    max-width:350px;
+
+    text-align:center;
+}
+
+/* FOTO BULAT */
+
+.top-profile img{
+
+    width:75px;
+    height:75px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid white;
+
+    margin-bottom:15px;
+}
+
+/* TITLE MEMORY */
+
+.memory-content h1{
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+    word-break:break-word;
+}
+
+/* CARD */
+
+.memory-card{
+
+    width:100%;
+
+    padding:20px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(10px);
+
+    text-align:left;
+
+    overflow:hidden;
+
+    word-break:break-word;
+
+    white-space:pre-line;
+
+    font-size:15px;
+
+    line-height:1.8;
+}
+
+/* JJ BUTTON */
+
+.jj-btn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:14px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff4d6d,
+    #ff85a2
+    );
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+/* JJ VIDEO */
+
+.jj-page{
+
+    position:fixed;
+    inset:0;
+
+    background:black;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999999;
+}
+
+.jj-page video{
+
+    width:100vw;
+    height:100vh;
+
+    object-fit:cover;
+
+    background:black;
+}
+
+</style>
+</head>
+<body>
+
+<div class="background"></div>
+
+<!-- REGISTER -->
+<div class="register-page" id="registerPage">
+
+    <div class="register-box">
+
+        <h1>❤️ Welcome ❤️</h1>
+
+        <p>Registrasi dulu sebelum masuk ✨</p>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <input type="email" id="email" placeholder="Gmail">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="registerUser()">
+            Masuk ❤️
+        </button>
+
+        <div class="error" id="errorText"></div>
+
+    </div>
+
+</div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="music1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HALAMAN -->
+<div class="container">
+
+    <div class="title">
+        🎉 Happy Birthday 🎂
+    </div>
+
+    <!-- SLIDER -->
+    <div class="slider">
+
+        <div class="slide active">
+            <img src="foto1.jpg">
+        </div>
+
+        <div class="slide">
+            <img src="foto2.jpg">
+        </div>
+
+        <div class="slide">
+            <img src="foto3.jpg">
+        </div>
+
+    </div>
+
+    <!-- TEXT -->
+    <div class="text-box">
+        <span id="typing"></span>
+    </div>
+
+    <!-- LOVE -->
+    <div class="big-love" onclick="openPage2()">
+        ❤️
+    </div>
+
+</div>
+
+<!-- PAGE 2 -->
+<div class="page2" id="page2">
+
+    <!-- LOGIN -->
+    <div class="login-box" id="loginBox2">
+
+        <h1>🔒 Private Memory</h1>
+
+        <input
+        type="password"
+        id="password2"
+        placeholder="Masukkan Sandi">
+
+        <button onclick="checkPassword2()">
+            Buka ❤️
+        </button>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="memory-content" id="memoryContent">
+
+        <div class="top-profile">
+            <img src="foto1.jpg">
+        </div>
+
+        <h1>
+            Perjalanan ARYA dan KEYSA ❤️
+        </h1>
+
+        <div class="memory-card">
+
+            <h2>
+                Awal Ketemu 💕
+            </h2>
+
+            <p id="memoryTyping"></p>
+
+            <div class="jj-btn" onclick="openJJ()">
+                ▶ Lanjut Jedag Jedug
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JJ VIDEO -->
+<div class="jj-page" id="jjPage">
+
+    <video
+    id="jjVideo"
+    playsinline
+    webkit-playsinline
+    controls>
+
+        <source src="jedagjedug.mp4" type="video/mp4">
+
+    </video>
+
+</div>
+
+<script>
+
+/* AUTO LOGIN */
+
+window.onload = function(){
+
+    if(localStorage.getItem("sudahLogin")){
+
+        document
+        .getElementById("registerPage")
+        .style.display = "none";
+
+        startMusic();
+    }
+}
+
+/* REGISTER */
+
+function registerUser(){
+
+    const username =
+    document.getElementById("username").value;
+
+    const email =
+    document.getElementById("email").value;
+
+    const password =
+    document.getElementById("password").value;
+
+    const error =
+    document.getElementById("errorText");
+
+    if(!email.includes("@gmail.com")){
+
+        error.innerHTML =
+        "Email harus @gmail.com 😢";
+
+        return;
+    }
+
+    if(username === "" ||
+       email === "" ||
+       password === ""){
+
+        error.innerHTML =
+        "Semua data wajib diisi 😢";
+
+        return;
+    }
+
+    localStorage.setItem(
+    "sudahLogin",
+    "iya");
+
+    document
+    .getElementById("registerPage")
+    .style.display = "none";
+
+    startMusic();
+}
+
+/* MUSIC */
+
+function startMusic(){
+
+  /* MUSIC FINAL */
+
+const music =
+document.getElementById("music");
+
+/* START MUSIC */
+
+function startMusic(){
+
+    music.volume = 1;
+
+    music.play().catch(()=>{
+
+        console.log("Autoplay diblok");
+
+    });
+}
+
+/* PAKSA PLAY */
+
+document.addEventListener(
+"click",
+()=>{
+
+    music.play();
+
+},
+{ once:true }
+);
+
+document.addEventListener(
+"touchstart",
+()=>{
+
+    music.play();
+
+},
+{ once:true }
+);
+}
+
+/* LOVE JATUH */
+
+setInterval(()=>{
+
+    const love =
+    document.createElement("div");
+
+    love.classList.add("love");
+
+    love.innerHTML="❤️";
+
+    love.style.left =
+    Math.random()*window.innerWidth+"px";
+
+    love.style.fontSize =
+    (Math.random()*20+15)+"px";
+
+    love.style.animationDuration =
+    (Math.random()*4+4)+"s";
+
+    document.body.appendChild(love);
+
+    setTimeout(()=>{
+        love.remove();
+    },7000);
+
+},250);
+
+/* SLIDER */
+
+let slides =
+document.querySelectorAll(".slide");
+
+let index = 0;
+
+setInterval(()=>{
+
+    slides[index]
+    .classList.remove("active");
+
+    index =
+    (index+1)%slides.length;
+
+    slides[index]
+    .classList.add("active");
+
+},4000);
+
+/* TYPING */
+
+const text = `
+Selamat ulang tahun sayang ❤️
+
+Semoga selalu sehat,
+bahagia,
+dan selalu sama aku 💕
+`;
+
+let i = 0;
+
+function typing(){
+
+    if(i < text.length){
+
+        document
+        .getElementById("typing")
+        .innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(typing,45);
+    }
+}
+
+typing();
+
+/* OPEN PRIVATE */
+
+function openPage2(){
+
+    document
+    .getElementById("page2")
+    .style.display = "flex";
+}
+
+/* PASSWORD */
+
+function checkPassword2(){
+
+    const pass =
+    document
+    .getElementById("password2")
+    .value;
+
+    if(pass === "232026"){
+
+        document
+        .getElementById("loginBox2")
+        .style.display = "none";
+
+        document
+        .getElementById("memoryContent")
+        .style.display = "block";
+
+        startMemoryTyping();
+
+    }else{
+
+        alert("Sandi salah 😢");
+    }
+}
+
+/* MEMORY TYPING */
+
+const memoryText = `
+Semua berawal pada
+2 Maret 2026 ✨
+
+Hari dimana semuanya berubah ❤️
+
+Semoga selalu bersama
+sampai kapanpun 💖
+`;
+
+let memoryIndex = 0;
+
+function startMemoryTyping(){
+
+    const target =
+    document.getElementById("memoryTyping");
+
+    target.innerHTML = "";
+
+    memoryIndex = 0;
+
+    function type(){
+
+        if(memoryIndex < memoryText.length){
+
+            target.innerHTML +=
+            memoryText.charAt(memoryIndex);
+
+            memoryIndex++;
+
+            setTimeout(type,45);
+        }
+    }
+
+    type();
+}
+
+/* OPEN JJ */
+
+function openJJ(){
+
+    const music =
+    document.getElementById("music");
+
+    const jjPage =
+    document.getElementById("jjPage");
+
+    const video =
+    document.getElementById("jjVideo");
+
+    /* STOP MUSIC */
+
+    music.pause();
+
+    /* SHOW VIDEO */
+
+    jjPage.style.display = "flex";
+
+    /* PLAY VIDEO */
+
+    video.currentTime = 0;
+
+    video.play();
+}
+
+</script>
+
+</body>
+</html>
